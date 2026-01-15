@@ -1,0 +1,4 @@
+google-genai
+streamlit
+pyperclip
+deep-translator
